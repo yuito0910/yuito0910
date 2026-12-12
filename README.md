@@ -1,4 +1,4 @@
-# Hi there, I'm [Your Name] 👋
+# Hi there, I'm Alec Vincent Lacap 👋
 
 Software Developer passionate about full-stack web development, backend systems, and machine learning. Below is a collection of my technical stack, personal projects, and open-source/team contributions.
 
@@ -18,20 +18,6 @@ Software Developer passionate about full-stack web development, backend systems,
 ---
 
 # 🚀 Projects & Contributions
-
-### Featured Contributions
-* **[Project / Repository Name](https://github.com/owner/repo)** — *Role (e.g., Backend & ML Contributor)*
-  * **What I built:** Briefly describe the feature, API, or model pipeline you developed.
-  * **Proof of work:** [View Merged Pull Request](https://github.com/owner/repo/pull/1) | [View My Commits](https://github.com/owner/repo/commits?author=your-username)
-* **[Private / Team Project Name]** — *Role (e.g., Full-Stack Developer)*
-  * **What I built:** Built REST endpoints with Node.js and MySQL, reducing query response time by 30%. *(Private Repository)*
-
-### Personal Projects
-| Project | Description | Tech Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Project One](https://github.com/your-username/project-one)** | Short one-line summary of what the app does. | Java, MySQL | [Source Code](https://github.com/your-username/project-one) • [Live Demo](https://your-username.github.io/project-one) |
-| **[Project Two](https://github.com/your-username/project-two)** | Short one-line summary of what the app does. | Node.js, MongoDB, Firebase | [Source Code](https://github.com/your-username/project-two) • [Live Demo](https://your-username.github.io/project-two) |
-| **[ML Project](https://github.com/your-username/ml-project)** | Short one-line summary of the model or dataset analysis. | PyTorch, Pandas, NumPy | [Source Code](https://github.com/your-username/ml-project) |
 
 ---
 
